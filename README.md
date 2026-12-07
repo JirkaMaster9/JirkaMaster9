@@ -1,6 +1,6 @@
 <!-- ───────────────────────── HEADER ───────────────────────── -->
 <p align="center">
-  <a href="https://github.com/JirkaMaster9"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b2633,50:8e2a30,100:e54b4b&height=200&section=header&text=JirkaMaster&fontSize=64&fontColor=e8e1d4&fontAlignY=38&desc=lazy%20%C2%B7%20stupid%20%C2%B7%20wierd%20%C2%B7%20ships%20anyway&descAlignY=58&descSize=18&animation=fadeIn" width="100%" height="198" /></a>
+  <a href="https://github.com/JirkaMaster9"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b2633,50:8e2a30,100:e54b4b&height=200&section=header&text=JirkaMaster&fontSize=64&fontColor=e8e1d4&fontAlignY=38&desc=lazy%20%C2%B7%20stupid%20%C2%B7%20wierd%20%C2%B7%20ships%20anyway&descAlignY=58&descSize=18&animation=fadeIn" width="854" height="200" /></a>
 </p>
 
 <p align="center">
@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JirkaMaster9"><img src="https://komarev.com/ghpvc/?username=JirkaMaster9&style=flat-square&color=e54b4b&label=profile+views" height="20" /></a>
-  <a href="https://github.com/JirkaMaster9?tab=followers"><img src="https://img.shields.io/github/followers/JirkaMaster9?style=flat-square&color=2b2633&labelColor=e54b4b" height="20" /></a>
-  <a href="https://github.com/JirkaMaster9"><img src="https://img.shields.io/badge/status-locked%20in-e54b4b?style=flat-square&labelColor=2b2633" height="20" /></a>
+  <a href="https://github.com/JirkaMaster9"><img src="https://komarev.com/ghpvc/?username=JirkaMaster9&style=flat-square&color=e54b4b&label=profile+views" width="104" height="20" /></a>
+  <a href="https://github.com/JirkaMaster9?tab=followers"><img src="https://img.shields.io/github/followers/JirkaMaster9?style=flat-square&color=2b2633&labelColor=e54b4b" width="82" height="20" /></a>
+  <a href="https://github.com/JirkaMaster9"><img src="https://img.shields.io/badge/status-locked%20in-e54b4b?style=flat-square&labelColor=2b2633" width="102" height="20" /></a>
 </p>
 
 ---
@@ -63,16 +63,16 @@ A 2D arena brawler where you play a slime in a wizard hat. Between rounds you **
 - ✅ 18 headless test scenes
 
 <p align="center">
-  <a href="https://godotengine.org"><img src="https://img.shields.io/badge/Godot_4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" height="28" /></a>
-  <a href="https://godotengine.org"><img src="https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godotengine&logoColor=white" height="28" /></a>
-  <a href="https://www.android.com"><img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" height="28" /></a>
+  <a href="https://godotengine.org"><img src="https://img.shields.io/badge/Godot_4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" width="116" height="28" /></a>
+  <a href="https://godotengine.org"><img src="https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godotengine&logoColor=white" width="112" height="28" /></a>
+  <a href="https://www.android.com"><img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" width="107" height="28" /></a>
 </p>
 <p align="center"><sub>🔒 private for now · ~13.5k lines of GDScript</sub></p>
 
 </td>
 <td width="50%" valign="top">
 
-<p align="center"><a href="https://www.minecraft.net"><img src="https://img.shields.io/badge/%E2%9A%94%EF%B8%8F-1.21.11-e54b4b?style=for-the-badge&labelColor=2b2633" height="40" /></a></p>
+<p align="center"><a href="https://www.minecraft.net"><img src="https://img.shields.io/badge/%E2%9A%94%EF%B8%8F-1.21.11-e54b4b?style=for-the-badge&labelColor=2b2633" width="166" height="40" /></a></p>
 
 <h3 align="center">💎 CPvP.cc Addon</h3>
 <p align="center"><i>A Meteor Client addon built for crystalpvp.cc.</i></p>
@@ -88,9 +88,9 @@ A crystal PvP addon built on its own **core**, so every module shares one swap, 
 - 🔬 Server Probe & Mine Probe for testing what the server accepts
 
 <p align="center">
-  <a href="https://openjdk.org"><img src="https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="28" /></a>
-  <a href="https://fabricmc.net"><img src="https://img.shields.io/badge/Fabric-DBD0B4?style=for-the-badge&logo=modrinth&logoColor=black" height="28" /></a>
-  <a href="https://meteorclient.com"><img src="https://img.shields.io/badge/Meteor-7B2CBF?style=for-the-badge&logo=meteor&logoColor=white" height="28" /></a>
+  <a href="https://openjdk.org"><img src="https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" width="99" height="28" /></a>
+  <a href="https://fabricmc.net"><img src="https://img.shields.io/badge/Fabric-DBD0B4?style=for-the-badge&logo=modrinth&logoColor=black" width="94" height="28" /></a>
+  <a href="https://meteorclient.com"><img src="https://img.shields.io/badge/Meteor-7B2CBF?style=for-the-badge&logo=meteor&logoColor=white" width="98" height="28" /></a>
 </p>
 <p align="center"><sub>🔒 private for now · ~11.5k lines of Java · 10 mixins</sub></p>
 
@@ -125,7 +125,7 @@ A crystal PvP addon built on its own **core**, so every module shares one swap, 
 </p>
 
 <p align="center">
-  <a href="https://github.com/JirkaMaster9"><img src="https://raw.githubusercontent.com/JirkaMaster9/JirkaMaster9/output/snake-dark.svg" width="100%" height="185" alt="snake eating my contributions" /></a>
+  <a href="https://github.com/JirkaMaster9"><img src="https://raw.githubusercontent.com/JirkaMaster9/JirkaMaster9/output/snake-dark.svg" width="880" height="192" alt="snake eating my contributions" /></a>
 </p>
 
 ---
@@ -135,4 +135,4 @@ A crystal PvP addon built on its own **core**, so every module shares one swap, 
   <sub>if you read this far, go touch grass for me. I can't, I'm compiling.</sub>
 </p>
 
-<a href="https://github.com/JirkaMaster9"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:e54b4b,50:8e2a30,100:2b2633&height=110&section=footer" width="100%" height="109" /></a>
+<a href="https://github.com/JirkaMaster9"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:e54b4b,50:8e2a30,100:2b2633&height=110&section=footer" width="854" height="110" /></a>
