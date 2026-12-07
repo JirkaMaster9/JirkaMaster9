@@ -23,7 +23,7 @@
 public class Jirka extends Human {
     String[] building = { "Meteor addons", "Godot games", "texture packs" };
     String   brain    = "half crystal PvP, half slime";
-    String   bio      = "lazy stupid wierd (not gay)";
+    String   bio      = "lazy stupid wierd";
     boolean  sleeps() { return false; }
 }
 ```
