@@ -34,7 +34,7 @@ public class Jirka extends Human {
 
 <p align="center">
   <a href="https://github.com/JirkaMaster9">
-    <img src="https://jirka-slime-eight.vercel.app/api/slime" width="480" alt="a random slime from Magic Slime" />
+    <img src="https://jirka-slime-eight.vercel.app/api/slime" width="480" height="300" alt="a random slime from Magic Slime" />
   </a>
   <br/>
   <sub>drawn live from the game's own hat, face and pattern files · 20 colors × 60 hats × 50 faces × 35 patterns × 17 hat colors ≈ <b>35.7 million</b> slimes</sub>
